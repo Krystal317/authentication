@@ -1,5 +1,6 @@
 const express = require('express');
 const connectDB = require('./config/db');
+const cors=require('cors')
 const autController=require('./controller/authController');
 const commodityController=require('./controller/commoditiesController');
 const studentController = require('./controller/studentController');
@@ -14,7 +15,7 @@ connectDB();
 
 //middleware to pass json data
 app.use(express.json());
-
+app.use(cors());
 
 //Routes
 app.use("/api/auth",autController);
