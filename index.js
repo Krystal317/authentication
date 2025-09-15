@@ -17,9 +17,9 @@ app.use(express.json());
 
 
 //Routes
-app.use("api/auth",autController);
-app.use("api/commodities",commodityController);
-app.use("api/students",studentController);
+app.use("/api/auth",autController);
+app.use("/api/commodities",commodityController);
+app.use("/api/students",studentController);
 
 
 
